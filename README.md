@@ -16,7 +16,7 @@ Everything is and always will be **free and open source**.
 | [UMK3 Godot Remake](https://github.com/MaryNCRT/UMK3-IOS-GODOT-REMAKE) | A remake in Godot 4 with every fight constant measured from the original binary |
 | [Mortal Kombat Gold — PC Port](https://github.com/MaryNCRT/MORTAL-KOMBAT-GOLD-DECOMPILED) | PC port in development |
 | [Manhunt 2 — PC Decompilation](https://github.com/MaryNCRT/MANHUNT-2-DECOMPILED) | PC decompilation in development |
-| [SM64DS Mod Creator](https://github.com/MaryNCRT/SM64-DS-MOD-CREATOR) | Model viewer and character editor for the Super Mario 64 DS PC port |
+| [SM64DS Mod Creator](https://github.com/MaryNCRT/SM64-DS-MOD-CREATOR) | Mod creator (model viewer and character editor) for [tangos](https://github.com/tangosdev)' Super Mario 64 DS PC port |
 
 ## Support MaryNCRT Projects
 
